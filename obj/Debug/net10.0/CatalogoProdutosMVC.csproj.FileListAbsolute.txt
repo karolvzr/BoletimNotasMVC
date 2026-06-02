@@ -95,3 +95,4 @@ C:\Users\karau\Documents\CatalogoProdutosMVC\obj\Debug\net10.0\refint\CatalogoPr
 C:\Users\karau\Documents\CatalogoProdutosMVC\obj\Debug\net10.0\CatalogoProdutosMVC.pdb
 C:\Users\karau\Documents\CatalogoProdutosMVC\obj\Debug\net10.0\CatalogoProdutosMVC.genruntimeconfig.cache
 C:\Users\karau\Documents\CatalogoProdutosMVC\obj\Debug\net10.0\ref\CatalogoProdutosMVC.dll
+C:\Users\karau\Documents\CatalogoProdutosMVC\obj\Debug\net10.0\CatalogoProdutosMVC.sourcelink.json
